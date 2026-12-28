@@ -14,12 +14,13 @@ same short conversation, and fill in a row. Each saved transcript in `transcript
 
 
 ## 2. Turn detection
-- **What I changed:** MIN_DELAY from 0.5 to 0.2
+- **What I changed:** Changed turn detection to VAD and MIN_DELAY 0.5 → 0.2
 - **What I expected:** Echo replies very fast
 - **What happened:** Fast but doesn't let me pause with filler words
 
 
 ## 3. Interruption
-- **What I changed:**
-- **What I expected:**
-- **What happened:**
+- **What I changed:** ALLOW_INTERRUPTIONS = False from True
+- **What I expected:** Echo takes time to reply when interrupted
+- **What happened:** No interruptions logged at all and Echo just goes on and on
+
