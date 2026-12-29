@@ -70,8 +70,7 @@ async def entrypoint(ctx: agents.JobContext):
         ),
     )
 
-    # When the call ends, save the transcript. Handy for your notes, and in Week 3 (P3)
-    # this is where the call summary gets sent to the P1 backend's POST /webhook.
+    # When the call ends, save the transcript and the settings used, so calls can be compared.
     async def save_transcript():
         folder = HERE / "transcripts"
         folder.mkdir(exist_ok=True)
